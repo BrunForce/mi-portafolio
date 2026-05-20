@@ -9,135 +9,157 @@
  */
 
 export const site = {
-  url: 'https://example.com',
+  url: 'https://example.com', // TODO: replace with deployed URL
   meta: {
-    title: 'Alex Morgan | Full-stack engineer',
+    title: 'Bruno Guillaumin Olivares | Cybersecurity & Cloud Engineer',
     description:
-      'Portfolio example: shipping reliable web products with clear architecture, tests, and delivery practices.',
+      'Portfolio of Bruno Guillaumin — Information Security undergrad focused on cloud architecture (Azure / AWS), vulnerability assessment, and governance frameworks (ISO 27001 / 27035 / 22301).',
   },
   hero: {
-    name: 'Alex Morgan',
-    role: 'Full-stack engineer',
-    tagline: 'From product intent to production — pragmatic systems, accessible UI, and maintainable code.',
-    contact: 'Open to collaborations and senior IC roles on product-minded teams.',
-    avatarSrc: '/favicon.svg',
-    avatarAlt: 'Alex Morgan',
+    name: 'Bruno Guillaumin Olivares',
+    role: 'Cybersecurity & Cloud Engineer',
+    tagline:
+      'Information Security undergrad building secure cloud systems — Azure, AWS, Python, and a pragmatic take on governance and risk.',
+    contact: 'Open to junior and mid-level roles in cybersecurity, cloud engineering, and SecOps.',
+    avatarSrc: '/profile.png',
+    avatarAlt: 'Bruno Guillaumin Olivares',
   },
   about: {
     paragraphs: [
-      'A brief, compelling introduction about who you are and what you do. Mention your core philosophy, your passion for building digital products, and your drive for creating efficient, high-impact solutions.',
-      'I care about clear boundaries between modules, automated checks in CI, and documentation that helps the next contributor ship safely.',
+      'I\'m a 9th-semester Information Security Engineering student based in Monterrey, Mexico, currently working as a Cloud Architect across Microsoft Azure and AWS. I like the intersection of secure-by-default infrastructure, automation in Python, and the governance work that keeps systems auditable.',
+      'My day-to-day mixes cloud usage and cost reporting, vulnerability scanning labs (Nessus, Nikto, TryHackMe), and applied cryptography. I aim to write code clear enough that the next contributor — or auditor — can pick it up without surprises.',
       {
-        heading: 'Example focus areas',
+        heading: 'Focus areas',
         bullets: [
-          'Designing APIs and client boundaries with typed contracts',
-          'Performance budgets, caching, and pragmatic observability',
-          'Shipping incrementally with feature flags and rollback-friendly deploys',
+          'Cloud architecture on Microsoft Azure and AWS',
+          'Vulnerability assessment and security operations',
+          'Applied cryptography — AES, DES, RSA, Diffie-Hellman',
+          'Compliance and governance — ISO 27001, ISO 27035, ISO 22301',
         ],
       },
       {
-        heading: 'Sample stack',
-        techItems: ['TypeScript', 'Astro', 'Tailwind CSS', 'Node', 'Vitest'],
+        heading: 'Stack',
+        techItems: ['Python', 'Java', 'C++', 'SQL / PostgreSQL', 'Azure', 'AWS', 'Kali Linux'],
       },
     ],
   },
   experiences: [
     {
-      period: '2025',
-      title: 'Lead Product Designer',
-      company: 'Lumen Studio',
+      period: '2025 — Present',
+      title: 'Cloud Architect (Azure & AWS)',
+      company: 'Current role',
       summary:
-        'Built a polished portfolio experience with accessible UI, motion-led interactions, and reusable components.',
+        'Design and operate cloud workloads across Microsoft Azure and AWS, with a focus on usage reporting, security baselines, and automation.',
       highlights: [
-        'Designed and shipped the complete website using Astro, Tailwind CSS, and content-driven components',
-        'Crafted consistent responsive layouts and accessible typography across desktop and mobile',
-        'Optimized asset delivery and performance for sub-1s page load metrics',
+        'Built automated CSV exports of Azure subscription usage to feed downstream finance and reporting pipelines',
+        'Apply IAM and access controls across multi-subscription environments under a least-privilege model',
+        'Bridge cloud operations with information-security best practices drawn from ISO 27001 controls',
       ],
-      tech: ['TypeScript', 'Astro', 'Tailwind CSS', 'Node', 'Vite'],
+      tech: ['Azure', 'AWS', 'Python', 'PowerShell', 'REST APIs'],
     },
     {
-      period: '2024',
-      title: 'Frontend Architect',
-      company: 'Nova Launch',
+      period: '2024 — 6 months', // TODO: verify exact dates
+      title: 'Systems & IT Desktop',
+      company: 'GP',
       summary:
-        'Delivered a modular marketing site and interactive product showcase for a launch-ready SaaS brand.',
+        'End-user IT support, system administration, and desktop operations for internal teams.',
       highlights: [
-        'Implemented a component-based design system with reusable cards, buttons, and hero sections',
-        'Built content-driven project pages, archive views, and client-side navigation enhancements',
-        'Added cross-browser polish and performance tuning with image optimization and lazy loading',
+        'Diagnosed and resolved hardware, OS, and connectivity incidents for end users',
+        'Maintained Windows endpoints and supported access-management workflows',
+        'Documented recurring incidents to shorten resolution times for repeat issues',
       ],
-      tech: ['Astro', 'TypeScript', 'Tailwind CSS', 'Node', 'Vite'],
+      tech: ['Windows', 'Active Directory basics', 'Ticketing'],
     },
     {
-      period: '2023',
-      title: 'UI Engineer',
-      company: 'Orbital Creative',
+      period: '2023 — 6 months', // TODO: verify exact dates
+      title: 'Collections Financial Analyst',
+      company: 'SERTEC S.A. de C.V.',
       summary:
-        'Created an interactive product showcase with a clean visual system and accessible component library.',
+        'Financial analysis and case management within the collections department.',
       highlights: [
-        'Built a flexible project card system for content updates without code changes',
-        'Improved brand consistency with typography, color, and motion guidelines',
-        'Added testing and quality checks for cross-device UI fidelity',
+        'Analyzed customer accounts and prioritized recovery actions',
+        'Coordinated with internal teams to keep case data accurate and current',
+        'Handled sensitive personal data under Mexico\'s LFPDPPP data-protection framework',
       ],
-      tech: ['Astro', 'Tailwind CSS', 'JavaScript', 'Node', 'Vitest'],
+      tech: ['Excel', 'Internal CRM', 'Data hygiene'],
+    },
+    {
+      period: 'Earlier',
+      title: 'English Tutor · Retail · Family business',
+      company: 'Various',
+      summary:
+        'Early roles that shaped my work ethic, bilingual fluency, and customer-facing skills before pivoting fully into tech.',
+      highlights: [
+        'Substitute English tutor — reinforced C1 English and one-on-one teaching skills',
+        '6 months at FEMSA as a general affiliate employee',
+        '2 years running a family snack-sales stand — sales, inventory, customer service',
+      ],
+      tech: ['English (C1)', 'Customer-facing', 'Reliability'],
     },
   ],
   featuredProjects: [
     {
-      title: 'Lumen Studio Website',
-      period: '2025',
-      summary: 'Built a polished portfolio experience with accessible UI, motion-led interactions, and reusable components.',
-      solution: 'Designed a modular component system with Astro and Tailwind CSS, ensuring consistent brand experience across all breakpoints.',
-      impact: 'Achieved sub-1s page load metrics and 95+ Lighthouse scores through optimized asset delivery and lazy loading strategies.',
-      image: 'astro-01.webp',
-      imageAlt: 'Lumen Studio website showcase',
+      title: 'csvmaker — Azure usage CSV exporter',
+      period: '2026',
+      summary:
+        'Automated download of Azure subscription usage data and export to CSV for downstream finance and reporting pipelines.',
+      solution:
+        'Solved the auth flow against the tenant portal, captured the usage payload programmatically, and shaped it into a stable CSV schema the downstream processing pipeline can consume.',
+      impact:
+        'Removed a manual portal-export step from monthly reporting. Next iteration wires the exporter directly into the processing pipeline so the report regenerates without human intervention.',
+      image: 'customer.jpg',
+      imageAlt: 'Azure usage CSV automation',
       techCategories: [
         {
-          category: 'Frontend',
-          items: ['TypeScript', 'Astro', 'Tailwind CSS', 'Responsive Design'],
+          category: 'Cloud',
+          items: ['Microsoft Azure', 'Usage / Billing API', 'Auth flow'],
         },
         {
-          category: 'Performance',
-          items: ['Asset Optimization', 'Lazy Loading', 'Image CDN'],
+          category: 'Automation',
+          items: ['Python', 'CSV pipeline', 'Scheduled runs'],
         },
       ],
     },
     {
-      title: 'Nova Launch Marketing Platform',
-      period: '2024',
-      summary: 'Delivered a modular marketing site and interactive product showcase for a launch-ready SaaS brand.',
-      solution: 'Implemented a content-driven architecture with reusable card components and dynamic project pages, enabling non-technical content updates.',
-      impact: 'Reduced content update time by 80% through intuitive component-based structure; enabled marketing team independence.',
-      image: 'astro-02.jpeg',
-      imageAlt: 'Nova Launch platform interface',
+      title: 'Vulnerability Assessment Lab',
+      period: '2024 — 2025',
+      summary:
+        'Hands-on lab work scanning and exploiting intentionally-vulnerable machines on TryHackMe and similar platforms.',
+      solution:
+        'Used Nessus Essentials and Nikto to discover and prioritize vulnerabilities, then walked exploitation paths in Kali Linux against vulnerable targets to understand both offensive and defensive sides of the loop.',
+      impact:
+        'Built practical fluency in the scan → triage → remediate cycle and a working vocabulary for talking to SOC, blue-team, and audit stakeholders.',
+      image: 'THM.jpg',
+      imageAlt: 'TryHackMe vulnerability assessment lab',
       techCategories: [
         {
-          category: 'Frontend',
-          items: ['Astro', 'TypeScript', 'Tailwind CSS'],
+          category: 'Tools',
+          items: ['Nessus Essentials', 'Nikto', 'Kali Linux'],
         },
         {
-          category: 'Developer Experience',
-          items: ['Vite', 'ESLint', 'Automated Testing'],
+          category: 'Practice',
+          items: ['TryHackMe', 'Virtual Machines', 'CVE triage'],
         },
       ],
     },
   ],
   projectArchivePage: {
     title: 'All projects',
-    description: 'Project archive: dates, roles, and technologies across representative engagements.',
-    intro: 'A concise archive of engagements and representative work.',
+    description: 'Coursework, labs, and engagements across information security, cloud, and applied programming.',
+    intro: 'A working archive of representative projects and learning milestones.',
   },
   projectArchive: [
-    { date: '2025', project: 'Design system rollout', role: 'Frontend', techStack: 'Astro, CSS, Storybook' },
-    { date: '2024', project: 'Checkout reliability', role: 'Full-stack', techStack: 'TypeScript, Postgres, Redis' },
-    { date: '2024', project: 'Auth hardening', role: 'Backend', techStack: 'OAuth2, JWT, rate limits' },
-    { date: '2023', project: 'Analytics pipeline', role: 'Data', techStack: 'SQL, dbt, warehouse' },
-    { date: '2023', project: 'Mobile web refresh', role: 'Frontend', techStack: 'HTML, CSS, a11y audits' },
+    { date: '2026', project: 'csvmaker — Azure usage CSV exporter', role: 'Cloud / Automation', techStack: 'Python, Azure API, CSV pipeline' },
+    { date: '2025', project: 'Azure & AWS architecture work', role: 'Cloud architect', techStack: 'Azure, AWS, IAM' },
+    { date: '2025', project: 'Vulnerability assessment exercises', role: 'Security lab', techStack: 'Nessus, Nikto, TryHackMe, Kali Linux' },
+    { date: '2024', project: 'Applied cryptography studies', role: 'Coursework', techStack: 'AES, DES, RSA, Diffie-Hellman' },
+    { date: '2024', project: 'CISCO networking labs', role: 'Networking', techStack: 'Routing, Switching, OSPF, RIP' },
+    { date: '2023', project: 'ISMS and governance frameworks', role: 'GRC study', techStack: 'ISO 27001, ISO 27035, ISO 22301' },
   ],
   contact: {
-    email: 'hello@example.com',
-    github: 'https://github.com/',
-    linkedin: 'https://www.linkedin.com/',
+    email: 'bguillaol@gmail.com',
+    github: 'https://github.com/', // TODO: replace with your GitHub profile URL
+    linkedin: 'https://www.linkedin.com/', // TODO: replace with your LinkedIn profile URL
   },
 } as const;
 
