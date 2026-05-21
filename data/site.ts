@@ -26,7 +26,7 @@ export const site = {
   },
   about: {
     paragraphs: [
-      'I\'m a 9th-semester Information Security Engineering student based in Monterrey, Mexico, currently working as a Cloud Architect across Microsoft Azure and AWS. I like the intersection of secure-by-default infrastructure, automation in Python, and the governance work that keeps systems auditable.',
+      'I\'m a proffessional graduate of the career Information Security Engineering student based in Monterrey, Mexico, currently working as a Cloud Architect across Microsoft Azure and AWS. I like the intersection of secure-by-default infrastructure, automation in Python, and the governance work that keeps systems auditable.',
       'My day-to-day mixes cloud usage and cost reporting, vulnerability scanning labs (Nessus, Nikto, TryHackMe), and applied cryptography. I aim to write code clear enough that the next contributor — or auditor — can pick it up without surprises.',
       {
         heading: 'Focus areas',
